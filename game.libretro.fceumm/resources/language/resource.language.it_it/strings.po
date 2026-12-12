@@ -31,7 +31,7 @@ msgstr "Credito icona: Anarkhya (anarkhya.deviantart.com)"
 
 msgctxt "#30001"
 msgid "Show Advanced System Options"
-msgstr "Mostra opzioni avanzate di sistema"
+msgstr "Mostra Opzioni Avanzate Di Sistema"
 
 msgctxt "#30002"
 msgid "Show advanced system options and tweaks."
@@ -91,7 +91,7 @@ msgstr "Cambia le opzioni di proporzioni, ritaglio dello schermo, tavolozza dei 
 
 msgctxt "#30016"
 msgid "Aspect Ratio"
-msgstr "Proporzioni"
+msgstr "Rapporto Dimensioni"
 
 msgctxt "#30017"
 msgid "Choose preferred aspect ratio."
@@ -143,7 +143,7 @@ msgstr "Rimuove pixel dalla parte inferiore dello schermo per simulare l'oversca
 
 msgctxt "#30029"
 msgid "Color Palette"
-msgstr "Tavolozza colori"
+msgstr "Tavolozza Colore"
 
 msgctxt "#30030"
 msgid "Choose from pre-generated palettes, a custom 64x3 palette from file or raw format (needs to use a nes-decoder shader)."
@@ -155,7 +155,7 @@ msgstr "Predefinito"
 
 msgctxt "#30032"
 msgid "AspiringSquire's Real"
-msgstr "Reale di AspiringSquire"
+msgstr "AspiringSquire Reale"
 
 msgctxt "#30033"
 msgid "Restored Wii VC"
@@ -171,11 +171,11 @@ msgstr "PPU RGB Nintendo"
 
 msgctxt "#30036"
 msgid "FBX's YUV-V3"
-msgstr "YUV-V3 di FBX"
+msgstr "YUV-V3 Di Fbx"
 
 msgctxt "#30037"
 msgid "FBX's Unsaturated-Final"
-msgstr "Finale insaturo di FBX"
+msgstr "Finale Insaturo Di Fbx"
 
 msgctxt "#30038"
 msgid "Sony CXA2025AS US"
@@ -183,27 +183,27 @@ msgstr "Sony CXA2025AS US"
 
 msgctxt "#30039"
 msgid "BMF's Final 2"
-msgstr "Finale 2 di BMF"
+msgstr "Finale 2 Del Bfm"
 
 msgctxt "#30040"
 msgid "BMF's Final 3"
-msgstr "Finale 3 di BMF"
+msgstr "Finale 3 Del Bfm"
 
 msgctxt "#30041"
 msgid "FBX's Smooth"
-msgstr "Liscio di FBX"
+msgstr "Liscio Fbx"
 
 msgctxt "#30042"
 msgid "FBX's Composite Direct"
-msgstr "Composito diretto di FBX"
+msgstr "Composito Diretto Fbx"
 
 msgctxt "#30043"
 msgid "FBX's PVM Style D93"
-msgstr "Stile PVM D93 di FBX"
+msgstr "Stile Pvm D93 Di Fbx"
 
 msgctxt "#30044"
 msgid "FBX's NTSC Hardware"
-msgstr "Hardware NTSC di FBX"
+msgstr "Hardware NTSC Di FBX"
 
 msgctxt "#30045"
 msgid "FBX's NES Classic (fixed)"
@@ -215,7 +215,7 @@ msgstr "NESCAP di RGBSource"
 
 msgctxt "#30047"
 msgid "nakedarthur's Wavebeam"
-msgstr "Wavebeam di nakedarthur"
+msgstr "wavebeam di nakedarthur"
 
 msgctxt "#30048"
 msgid "FBX's Digital Prime"
@@ -615,7 +615,7 @@ msgstr "Cambia le impostazioni di turbo, Arkanoid e pistola ottica."
 
 msgctxt "#30153"
 msgid "Turbo Enable"
-msgstr "Abilita turbo"
+msgstr "Attiva Turbo"
 
 msgctxt "#30154"
 msgid "Enables or disables turbo buttons."
@@ -659,7 +659,7 @@ msgstr "Pistola ottica a bersagli sequenziali"
 
 msgctxt "#30164"
 msgid "Touchscreen"
-msgstr "Touchscreen"
+msgstr "Schermo tattile"
 
 msgctxt "#30165"
 msgid "Mouse"
@@ -723,7 +723,7 @@ msgstr "Sensibilità del mouse in percentuale."
 
 msgctxt "#30180"
 msgid "Allow Opposing Directions"
-msgstr "Consenti direzioni opposte"
+msgstr "Permetti Direzioni Opposte"
 
 msgctxt "#30181"
 msgid "Allows simultaneous UP+DOWN or LEFT+RIGHT button combinations, which can create different effects in some games."
@@ -731,7 +731,7 @@ msgstr "Consente combinazioni simultanee di pulsanti UP+DOWN o LEFT+DIRITTO, che
 
 msgctxt "#30182"
 msgid "Emulation Hacks"
-msgstr "Hack di emulazione"
+msgstr "Hack di Emulazione"
 
 msgctxt "#30183"
 msgid "Change processor overclocking and emulation accuracy settings affecting low-level performance and compatibility."
@@ -739,7 +739,7 @@ msgstr "Cambia le impostazioni di overclocking e di precisione di emulazione del
 
 msgctxt "#30184"
 msgid "No Sprite Limit"
-msgstr "Nessun limite di sprite"
+msgstr "Nessun Limite Sprite"
 
 msgctxt "#30185"
 msgid "Removes the 8-per-scanline hardware limit. This reduces sprite flickering but can cause some games to glitch since some use this for effects."
@@ -783,7 +783,7 @@ msgstr "Casuale"
 
 msgctxt "#30195"
 msgid "Swap Duty Cycles"
-msgstr "Scambia cicli di funzione"
+msgstr "Scambia Cicli Di Funzione"
 
 msgctxt "#30196"
 msgid "Channel 1 (Square 1)"

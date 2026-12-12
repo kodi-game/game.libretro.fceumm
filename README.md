@@ -8,7 +8,7 @@ FCEUmm merges elements from FCEU Ultra, FCEU rerecording, FCEUXD, FCEUXDSP, FCEU
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
