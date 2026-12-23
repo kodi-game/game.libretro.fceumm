@@ -28,6 +28,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Nintendo - NES / Famicom (FCEUmm)</summary>
 		<summary lang="cs_CZ">Nintendo - NES / Famicom (FCEUmm)</summary>
 		<summary lang="da_DK">Nintendo - NES / Famicom (FCEUmm)</summary>
 		<summary lang="en_GB">Nintendo - NES / Famicom (FCEUmm)</summary>
@@ -38,6 +39,7 @@
 		<summary lang="ru_RU">Nintendo - NES / Famicom (FCEUmm)</summary>
 		<summary lang="sv_SE">Nintendo - NES / Famicom (FCEUmm)</summary>
 		<summary lang="zh_CN">任天堂 - NES / Famicom (FCEUmm)</summary>
+		<description lang="ca_ES">FCEUmm emula les plataformes NES, Famicom i Famicom Disk System (FDS).[CR][CR]FCEUmm fusiona elements de FCEU Ultra, FCEU rerecording, FCEUXD, FCEUXDSP, FCEUXDSP CE i FCEU-mm en una sola branca de FCEU.</description>
 		<description lang="cs_CZ">FCEUmm emuluje platformy NES, Famicom a Famicom Disk System (FDS).[CR][CR]FCEUmm slučuje prvky z FCEU Ultra, FCEU rerecording, FCEUXD, FCEUXDSP, FCEUXDSP CE a FCEU-mm do jedné větve FCEU.</description>
 		<description lang="da_DK">FCEUmm emulerer NES-, Famicom- og Famicom Disk System-platforme (FDS).[CR][CR]FCEUmm fusionerer elementer fra FCEU Ultra, FCEU-genoptagelse, FCEUXD, FCEUXDSP, FCEUXDSP CE og FCEU-mm til et enkelt branch af FCEU.</description>
 		<description lang="de_DE">FCEUmm emuliert NES-, Famicom- und „Famicom Disk System“(FDS)-Plattformen[CR][CR]FCEUmm vereint Elemente von FCEU Ultra, FCEU rerecording, FCEUXD, FCEUXDSP, FCEUXDSP CE und FCEU-mm in einem einzigen Ableger von FCEU.</description>
